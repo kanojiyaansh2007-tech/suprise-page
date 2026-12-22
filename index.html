@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ansh</title>
+    <style>
+      .card {
+        background: rgb(237, 144, 144);
+        max-width: 400px;
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 20px;
+      }
+      .card {
+        animation: aao 1.5s ease;
+      }
+      @keyframes aao {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 2;
+          transform: translateY(0);
+        }
+      }
+      p {
+        font-size: 19px;
+        line-height: 1.7;
+      }
+      h1 {
+        color: #d63384;
+      }
+      body {
+        font-family: Arial;
+        background: #7c203e;
+      }
+      button {
+        background: #c86496;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 10px;
+        font-size: 16px;
+        display: block;
+        margin: 20px auto 0;
+      }
+      .snow {
+        position: fixed;
+        top: -30px;
+        color: #71bcde;
+        animation: fall linear infinite;
+      }
+      @keyframes fall {
+        to {
+          transform: translateY(110vh);
+        }
+      }
+      button:hover {
+        background: #d63384;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>meri pyaari Anjali💛</h1>
+      <p>
+        Ye website sirf aapke liye banayi gayi hai. Aapko ye pasand aaye to
+        mujhe khushi hogi.
+      </p>
+      <p>
+        Aapko lagta hai aap achhi nahi dekhti lekin aapko ye bahut badi galat
+        fehmi hai u r the best
+      </p>
+      <p>Aap bahut caring ho isliye aap mujhe aur achi lagti ho</p>
+
+      <button onclick="alert('Nijer kheyal rekho, tumi onek bishesh😉')">
+        Anjuu ke liye chota sa suprise
+      </button>
+    </div>
+    <script>
+      for (let i = 0; i < 30; i++) {
+        const s = document.createElement("div");
+        s.className = "snow";
+        s.textContent = "❄";
+        s.style.left = Math.random() * 100 + "vw";
+        s.style.fontSize = 10 + Math.random() * 20 + "px";
+        s.style.animationDuration = 5 + Math.random() * 5 + "s";
+        s.style.animationDelay = Math.random() * 5 + "s";
+        document.body.appendChild(s);
+      }
+    </script>
+  </body>
+</html>
